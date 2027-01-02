@@ -5,14 +5,18 @@
     "name": "手工喷漆",
     "description": "月初做过一款表盘，灵感其实来自我的摆摊车。喷漆落在透明板上，边缘微微晕开，几层颜色叠在一起。\n\n于是我把时间拆成七层，想象每一层透明片上都喷了一部分数字。正面看是完整的时间，前后翻动手腕，数字就会错开。手腕回正，又重新拼在一起。\n\n这次给时间换了五种漆面：信号红、暖交通黄、克莱因蓝、炭黑白漆、松针绿。它们来自旧消防箱、日晒的路牌、群青颜料、刷过白漆的旧物，还有林间的松针。五色可自由切换。息屏保留相同的字形与漆色，换成纯黑背景。\n\n为两种屏幕形态独立排版：小米手环 10 / 11（含 NFC），小米手环 9 Pro / 10 Pro。翻腕时透明叠片随传感器角度错位；无法读取传感器时回退静态时间。\n\n单次购买，后续不定期维护与新增配色，或许还会解锁新的惊喜。欢迎留言建议。\n\n绑定购买时使用的爱发电账号后，在 AstroBox 激活对应资源。",
     "preview": [
-      "media/01 信号红 · 色彩故事.webp",
-      "media/02 暖交通黄 · 色彩故事.webp",
-      "media/03 克莱因蓝 · 色彩故事.webp",
-      "media/04 炭黑白漆 · 色彩故事.webp",
-      "media/05 松针绿 · 色彩故事.webp"
+      "media/01 原版主视觉.webp",
+      "media/02 材质与细节.webp",
+      "media/03 翻腕动效.webp",
+      "media/04 Pro设备外观.webp",
+      "media/05 信号红.webp",
+      "media/06 暖交通黄.webp",
+      "media/07 克莱因蓝.webp",
+      "media/08 炭黑白漆.webp",
+      "media/09 松针绿.webp"
     ],
     "icon": "media/头像.png",
-    "cover": "media/封面-亚克力喷漆标题与色卡.png",
+    "cover": "media/封面-磨砂亚克力无边满版.png",
     "author": [
       {
         "name": "ymuye61",
@@ -65,6 +69,10 @@
     }
   },
   "ext": {
+    "forceUpdate": {
+      "version": "1.1.5",
+      "strategy": "prompt"
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
