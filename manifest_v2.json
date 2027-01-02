@@ -9,8 +9,7 @@
       "media/02 暖交通黄 · 色彩故事.webp",
       "media/03 克莱因蓝 · 色彩故事.webp",
       "media/04 炭黑白漆 · 色彩故事.webp",
-      "media/05 松针绿 · 色彩故事.webp",
-      "media/06 Pro 设备外观.webp"
+      "media/05 松针绿 · 色彩故事.webp"
     ],
     "icon": "media/头像.png",
     "cover": "media/封面-亚克力喷漆标题与色卡.png",
@@ -21,7 +20,18 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "小红书主页",
+      "url": "https://xhslink.com/o/9dpRTNSH2lK",
+      "icon": "link"
+    },
+    {
+      "title": "小红书设计介绍",
+      "url": "https://xhslink.com/o/8HphhWdL7rZ",
+      "icon": "figma-logo"
+    }
+  ],
   "downloads": {
     "xmb10": {
       "version": "1.1.5",
