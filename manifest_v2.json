@@ -3,17 +3,17 @@
     "id": "979830759601",
     "restype": "watchface",
     "name": "手工喷漆",
-    "description": "月初做过一款表盘，灵感其实来自我的摆摊车。当时很着迷于喷漆落在透明板上之后，那种边缘微微晕开、几层颜色叠在一起的效果。\n\n于是我试着把时间拆成七层，想象每一层透明片上都喷了一部分数字。正面看是完整的时间，前后翻动手腕，数字就会错开，像几块透明片在眼前发生了位移。手腕回正，它们又重新拼在一起。\n\n字体选了 Oxanium Bold，配色也只留下最初的米白和朱红。息屏则保留相同的字形和喷漆颜色，只把底色换成黑色。\n\n这款表盘前前后后改了很多次，反倒还是最早的版本让我觉得有意思。把它从旧文件里翻出来，重新整理了一遍，叫它《手工喷漆》。\n\n适配小米手环 10 / 11（含 NFC）以及 9 Pro / 10 Pro，两种屏幕形态分别独立排版。前后翻腕时叠片随角度错位，传感器不可用时回退至静态时间。\n\n单次购买，绑定购买时使用的爱发电账号后，在 AstroBox 激活对应资源。",
+    "description": "月初做过一款表盘，灵感其实来自我的摆摊车。喷漆落在透明板上，边缘微微晕开，几层颜色叠在一起。\n\n于是我把时间拆成七层，想象每一层透明片上都喷了一部分数字。正面看是完整的时间，前后翻动手腕，数字就会错开。手腕回正，又重新拼在一起。\n\n这次给时间换了五种漆面：信号红、暖交通黄、克莱因蓝、炭黑白漆、松针绿。它们来自旧消防箱、日晒的路牌、群青颜料、刷过白漆的旧物，还有林间的松针。五色可自由切换。息屏保留相同的字形与漆色，换成纯黑背景。\n\n为两种屏幕形态独立排版：小米手环 10 / 11（含 NFC），小米手环 9 Pro / 10 Pro。翻腕时透明叠片随传感器角度错位；无法读取传感器时回退静态时间。\n\n单次购买，后续不定期维护与新增配色，或许还会解锁新的惊喜。欢迎留言建议。\n\n绑定购买时使用的爱发电账号后，在 AstroBox 激活对应资源。",
     "preview": [
-      "media/01 胶囊主视觉.webp",
-      "media/02 Pro 设备外观.webp",
-      "media/03 材质与细节.webp",
-      "media/04 亮屏息屏.webp",
-      "media/05 胶囊翻腕动效.webp",
-      "media/06 Pro 翻腕动效.webp"
+      "media/01 信号红 · 色彩故事.webp",
+      "media/02 暖交通黄 · 色彩故事.webp",
+      "media/03 克莱因蓝 · 色彩故事.webp",
+      "media/04 炭黑白漆 · 色彩故事.webp",
+      "media/05 松针绿 · 色彩故事.webp",
+      "media/06 Pro 设备外观.webp"
     ],
     "icon": "media/头像.png",
-    "cover": "media/封面.png",
+    "cover": "media/封面-亚克力喷漆标题与色卡.png",
     "author": [
       {
         "name": "ymuye61",
@@ -24,34 +24,34 @@
   "links": [],
   "downloads": {
     "xmb10": {
-      "version": "1.1.0",
-      "file_name": "downloads/手工喷漆-Band10-11-v1.0.0.bin",
-      "versionCode": 65792
+      "version": "1.1.5",
+      "file_name": "downloads/手工喷漆-Band10-11-v1.1.5.bin",
+      "versionCode": 65797
     },
     "xmb10nfc": {
-      "version": "1.1.0",
-      "file_name": "downloads/手工喷漆-Band10-11-v1.0.0.bin",
-      "versionCode": 65792
+      "version": "1.1.5",
+      "file_name": "downloads/手工喷漆-Band10-11-v1.1.5.bin",
+      "versionCode": 65797
     },
     "xmb10p": {
-      "version": "1.0.0",
-      "file_name": "downloads/手工喷漆-Band10Pro-v1.0.0.bin",
-      "versionCode": 65536
+      "version": "1.1.5",
+      "file_name": "downloads/手工喷漆-Band10Pro-v1.1.5.bin",
+      "versionCode": 65797
     },
     "xmb11": {
-      "version": "1.1.0",
-      "file_name": "downloads/手工喷漆-Band10-11-v1.0.0.bin",
-      "versionCode": 65792
+      "version": "1.1.5",
+      "file_name": "downloads/手工喷漆-Band10-11-v1.1.5.bin",
+      "versionCode": 65797
     },
     "xmb11nfc": {
-      "version": "1.1.0",
-      "file_name": "downloads/手工喷漆-Band10-11-v1.0.0.bin",
-      "versionCode": 65792
+      "version": "1.1.5",
+      "file_name": "downloads/手工喷漆-Band10-11-v1.1.5.bin",
+      "versionCode": 65797
     },
     "xmb9p": {
-      "version": "1.0.0",
-      "file_name": "downloads/手工喷漆-Band9Pro-v1.0.0.bin",
-      "versionCode": 65536
+      "version": "1.1.5",
+      "file_name": "downloads/手工喷漆-Band9Pro-v1.1.5.bin",
+      "versionCode": 65797
     }
   },
   "ext": {
